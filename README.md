@@ -13,5 +13,6 @@ I build offline-first learning tools and Persian-first web experiences.
 | **Kasit Stream** · کاسیت استریم |
 | **Dr. Azar Mahmoudvand Website** · طراحی سایت دکتر آذر محمودوند |
 | **DaruShift Lorestan** · دارو شیفت لرستان |
+| **Kasit AI Power Timer** · تایمر برق کاسیت |
 
 <sub>این ویترین فقط عنوان پروژه‌ها را معرفی می‌کند؛ کد و فایل‌های پروژه‌ها خصوصی‌اند.</sub>
