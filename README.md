@@ -10,7 +10,8 @@ I build offline-first learning tools and Persian-first web experiences.
 | پروژه · Project |
 | --- |
 | **Kasit AI Smart Teacher** · معلم هوشمند کاسیت |
-| **Kasit Stream** |
+| **Kasit Stream** · کاسیت استریم |
 | **Dr. Azar Mahmoudvand Website** · طراحی سایت دکتر آذر محمودوند |
+| **DaruShift Lorestan** · دارو شیفت لرستان |
 
 <sub>این ویترین فقط عنوان پروژه‌ها را معرفی می‌کند؛ کد و فایل‌های پروژه‌ها خصوصی‌اند.</sub>
