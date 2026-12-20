@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title description">
+<title id="title">Mohammad Sepahvand — Kasit AI</title>
+<desc id="description">Navy and teal portfolio banner for Mohammad Sepahvand, software engineer.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1"><stop stop-color="#121C33"/><stop offset="1" stop-color="#102B38"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#68E7C5"/><stop offset="1" stop-color="#8FAEFF"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#A8D9E7" stroke-opacity=".14"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="248" rx="26" fill="url(#background)" stroke="#354E62" stroke-width="2"/>
+<path d="M662 220 786 30H970V220Z" fill="url(#grid)"/>
+<path d="M702 205 810 47M722 205 830 47M904 205 956 131" stroke="#90DCDF" stroke-opacity=".28" stroke-width="2"/>
+<rect x="52" y="47" width="38" height="4" rx="2" fill="url(#accent)"/>
+<text x="52" y="80" fill="#82E2CA" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="3">KASIT AI / PORTFOLIO</text>
+<text x="50" y="145" fill="#F2F7FC" font-family="system-ui, Segoe UI, sans-serif" font-size="53" font-weight="750">Mohammad Sepahvand</text>
+<text x="53" y="187" fill="#B6CBD8" font-family="system-ui, Segoe UI, sans-serif" font-size="22">Software engineering · Offline AI · Persian web</text>
+<path d="M810 59h87l42 65-42 65h-87l-42-65z" fill="#142D40" stroke="url(#accent)" stroke-width="2"/>
+<path d="M819 95v57m0-28 37-29m-37 29 37 28m19-57v57" stroke="#ECF7FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="903" cy="147" r="5" fill="#68E7C5"/>
+</svg>
